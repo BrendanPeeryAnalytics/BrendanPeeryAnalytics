@@ -22,6 +22,10 @@ Across 250 team-seasons, how much did payroll differ between clubs batting .260 
 
 Stays longer than ten days made up **7.7% of bed records but 32.1% of recorded days**. I used SQL and R to check the distribution and a fictional example to show how joining on patient ID can mix up separate admissions.
 
+### [MLB salary cap and floor](https://github.com/BrendanPeeryAnalytics/mlb-salary-cap-analysis)
+
+How would a proposed payroll range affect all 30 teams? Applying the proposal to 2026 tax payrolls put **8 teams above the cap and 12 below the full floor**. I compared two spending thresholds and built a team-by-team infographic in R.
+
 ## Other projects
 
 | Project | What I investigated | Approach |
