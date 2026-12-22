@@ -18,12 +18,15 @@ Did WNBA players shoot more threes or get better at making them? Across 734,664 
 
 Across 250 team-seasons, how much did payroll differ between clubs batting .260 and .270? The estimated gap fell from **$5.36 million to $3.14 million** after accounting for the season. I also checked the original payroll rankings against the reported amounts.
 
+### [Hospital management in SQL and R](https://github.com/BrendanPeeryAnalytics/hospital-management-sql)
+
+Stays longer than ten days made up **7.7% of bed records but 32.1% of recorded days**. I used SQL and R to check the distribution and a fictional example to show how joining on patient ID can mix up separate admissions.
+
 ## Other projects
 
 | Project | What I investigated | Approach |
 | --- | --- | --- |
 | **Aluminum finishing** | Did sanding time or direction affect surface roughness across 24 observations? | Randomized block design and ANOVA |
-| **Hospital operations** | Which surgeries were most common, and how long did patients stay? | SQL queries and visualization in R |
 | **Dental clinics** | Which measures explained the most variation across 12 simulated clinics? | Principal component analysis and interactive 3D plots |
 
 ## Tools I use
