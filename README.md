@@ -4,7 +4,13 @@
 
 As a baseball fan, I wanted to know whether teams with higher batting averages also had bigger payrolls. I used R to explore that question across a decade of MLB seasons. I’m especially interested in how statistical models can help people weigh uncertainty in sports and financial markets.
 
-## Selected projects
+## Featured study
+
+### [Student housing satisfaction in Provo](https://github.com/BrendanPeeryAnalytics/provo-student-housing-analysis)
+
+Our team collected 144 survey responses. Of the 135 current students who rated their housing overall, **68.9% were satisfied or very satisfied**. Explore the sampling design, compare seven housing features, or reproduce the chart in R.
+
+## Other projects
 
 | Project | What I investigated | Approach |
 | --- | --- | --- |
